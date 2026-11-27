@@ -1,0 +1,13 @@
+CREWBALANCE | WEEKLY CAPACITY REVIEW
+Week: 2026-W49 | Alert threshold: 100% | Fictional sample data
+------------------------------------------------------------------------------
+ENGINEER          LOAD   UTIL.  STATUS           SUGGESTION
+------------------------------------------------------------------------------
+ENG-01        46/40      115%  OVER CAPACITY    Review moving 6h DRONE work to ENG-04
+ENG-02        30/36       83%  OK               —
+ENG-03        32/40       80%  OK               —
+ENG-04        18/40       45%  OK               —
+ENG-05        24/32       75%  OK               —
+------------------------------------------------------------------------------
+MANAGER REVIEW: approve, edit, or reject. This prototype never changes the plan.
+WHY: skill match = systems; recipient has 22h free.

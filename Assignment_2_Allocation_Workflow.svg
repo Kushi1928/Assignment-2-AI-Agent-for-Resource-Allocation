@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="980" viewBox="0 0 1100 980">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#526b7c"/></marker>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#163247}.title{font-size:30px;font-weight:bold}.subtitle{font-size:16px;fill:#526b7c}.step{font-size:19px;font-weight:bold}.desc{font-size:15px}.tag{font-size:14px;font-weight:bold}.box{fill:#eef6fb;stroke:#39799b;stroke-width:2;rx:16}.decision{fill:#fff4d6;stroke:#c48b22;stroke-width:2}.review{fill:#eff7ee;stroke:#56844c;stroke-width:2;rx:16}.end{fill:#f1eff9;stroke:#7764a0;stroke-width:2;rx:16}.arrow{stroke:#526b7c;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1100" height="980" fill="#ffffff"/>
+<text x="60" y="58" class="title">CrewBalance: keeping workloads balanced</text>
+<text x="60" y="88" class="subtitle">A simple weekly check that suggests changes for a manager to review.</text>
+
+<rect x="310" y="125" width="480" height="105" class="box"/>
+<text x="350" y="165" class="step">1. Collect the plan</text>
+<text x="350" y="195" class="desc">Who is working on which project, and for how many hours?</text>
+<path d="M550 230 V270" class="arrow"/>
+
+<rect x="310" y="280" width="480" height="105" class="box"/>
+<text x="350" y="320" class="step">2. Add up each person’s hours</text>
+<text x="350" y="350" class="desc">Compare each weekly total with that person’s capacity.</text>
+<path d="M550 385 V425" class="arrow"/>
+
+<polygon points="550,430 730,505 550,580 370,505" class="decision"/>
+<text x="480" y="500" class="step">Over capacity?</text>
+<text x="499" y="527" class="desc">More hours than available?</text>
+
+<path d="M370 505 H195 V635" class="arrow"/>
+<text x="260" y="490" class="tag">NO</text>
+<rect x="60" y="645" width="270" height="105" class="end"/>
+<text x="90" y="685" class="step">Show workload status</text>
+<text x="90" y="715" class="desc">No change needed this week.</text>
+
+<path d="M730 505 H905 V625" class="arrow"/>
+<text x="795" y="490" class="tag">YES</text>
+<rect x="760" y="635" width="290" height="125" class="box"/>
+<text x="790" y="675" class="step">3. Suggest a fix</text>
+<text x="790" y="705" class="desc">Find suitable work to move</text>
+<text x="790" y="729" class="desc">to a skilled person with time.</text>
+<path d="M905 760 V800" class="arrow"/>
+
+<rect x="650" y="810" width="400" height="105" class="review"/>
+<text x="680" y="850" class="step">4. Manager reviews suggestion</text>
+<text x="680" y="880" class="desc">Approve, edit, or reject it. No auto-changes.</text>
+<path d="M650 862 H520 V940" class="arrow"/>
+<rect x="310" y="925" width="420" height="45" class="end"/>
+<text x="350" y="954" class="desc">If approved, update the plan and notify the team.</text>
+</svg>
